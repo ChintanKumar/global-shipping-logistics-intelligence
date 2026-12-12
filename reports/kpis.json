@@ -1,0 +1,8 @@
+{
+  "shipment_count": 5500,
+  "total_freight_usd": 19689240.2,
+  "avg_freight_usd": 3579.86,
+  "on_time_rate_delivered": 0.722,
+  "avg_delay_days_delivered": 1.67,
+  "total_tickets": 2200
+}

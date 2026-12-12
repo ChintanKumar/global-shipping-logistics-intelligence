@@ -1,0 +1,19 @@
+{
+  "delay_classification": {
+    "rows": 4251,
+    "train_rows": 3188,
+    "test_rows": 1063,
+    "accuracy": 0.6632,
+    "f1": 0.5096,
+    "roc_auc": 0.6753,
+    "baseline_majority_accuracy": 0.7225
+  },
+  "freight_cost_regression": {
+    "rows": 5500,
+    "test_rows": 1375,
+    "mae_usd": 418.56,
+    "r2": 0.8785,
+    "baseline_mean_mae_usd": 1264.28
+  },
+  "interpretation": "These models were trained on synthetic data. Metrics evaluate the held-out synthetic sample only, not real-world shipping outcomes. Predictions are decision-support signals, not guaranteed forecasts. No post-delivery outcome is used as an input feature."
+}
